@@ -5,7 +5,7 @@ This is a list of links that inspire this project:
 ### people
 on the topic of peoplecentricity and eq/ei  
 
-- (coming soon)
+- say your name: addressing someone's name with the proper pronunciation is everything
 
 
 ### sound
