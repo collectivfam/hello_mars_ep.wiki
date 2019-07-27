@@ -16,5 +16,5 @@ Potential writtens.
 <br>
 <br>
 
-### [next →](https://github.com/collectivfam/hello_mars_ep/wiki/00__the_pad)
+### [The Pad →](https://github.com/collectivfam/hello_mars_ep/wiki/00__the_pad)
 
