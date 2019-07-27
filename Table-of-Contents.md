@@ -1,5 +1,3 @@
-# Table of Contents
-
 #### [The Pad](https://github.com/collectivfam/hello_mars_ep/wiki/00__the_pad)
 A place to capture themes then generate thoughts.
 
